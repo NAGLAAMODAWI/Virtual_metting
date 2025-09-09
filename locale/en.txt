@@ -1,0 +1,240 @@
+#: locale=en
+
+## Action
+
+### URL
+PopupWebFrameBehaviour_AB207B44_B92F_DEA9_41E3_A2568E08A1CE.url = https://vr-twins.com/
+
+## Hotspot
+
+### Text
+QuadHotspotPanoramaOverlayTextImage_ABC9D004_B691_D8E6_41C0_08FB53A1CDBA.text = MODEL_A
+QuadHotspotPanoramaOverlayTextImage_BD22F6A1_9F0F_A6A1_41BB_D75CA3AB4800.text = MODEL_A
+HotspotPanoramaOverlayTextImage_BAFE9464_9F03_D9A7_41C0_5EE12ABABCBC.text = MODEL_B
+HotspotPanoramaOverlayTextImage_ABC8C007_B691_D8E2_41E6_B251CC64C9D8.text = MODEL_B
+QuadHotspotPanoramaOverlayTextImage_FD0283A3_B9EE_DF22_41E2_D545F4A25A39.text = MODEL_C
+QuadHotspotPanoramaOverlayTextImage_FDA186D6_B9F2_3962_41DC_D2B5E2F70D1E.text = MODEL_C
+HotspotPanoramaOverlayTextImage_A39B2EF0_BAE5_D769_41CA_3D91D8B890C4.text = شارع عرض 20 متر
+HotspotPanoramaOverlayTextImage_A265730E_BAEB_4EB9_41C8_794A318A9D69.text = شارع عرض 30 متر
+
+### Tooltip
+HotspotPanoramaOverlayArea_ABF40FF8_B69E_272E_415D_D8A0810DCFF4.toolTip = Model_A
+HotspotPanoramaOverlayArea_8FB2BACC_9D03_AEE0_41E2_DB51EBBCA09A.toolTip = Model_A
+HotspotPanoramaOverlayArea_8831873F_9D03_A7A1_41C5_8FDF0F16D8E6.toolTip = Model_B
+HotspotPanoramaOverlayArea_ABFC5FFD_B69E_2726_41D7_AAFDC803BB12.toolTip = Model_B
+HotspotPanoramaOverlayArea_88B78897_9D0F_6961_41CE_753EC3E6FA5E.toolTip = Unite_A1
+HotspotPanoramaOverlayArea_ABF33FFB_B69E_2722_41AB_3344A3DF4636.toolTip = Unite_A1
+HotspotPanoramaOverlayArea_89B265A6_9D07_FAA0_41D9_53CAE7D387E8.toolTip = Unite_A2
+HotspotPanoramaOverlayArea_ABF46002_B691_D8E2_41A4_98B4DEF1E79D.toolTip = Unite_A2
+HotspotPanoramaOverlayArea_884E0911_9D00_EB61_41C9_84CA6A7A4CB0.toolTip = Unite_A3
+HotspotPanoramaOverlayArea_ABF44001_B691_D8DE_41DE_415F3AE6249C.toolTip = Unite_A3
+HotspotPanoramaOverlayArea_88B261CC_9D07_5AE0_41E1_460EFF7C06D5.toolTip = Unite_B1
+HotspotPanoramaOverlayArea_ABFC3FFE_B69E_2722_41D6_9F24BC712927.toolTip = Unite_B1
+HotspotPanoramaOverlayArea_8988F564_9D01_DBA7_41E1_D4CB98B6DFD0.toolTip = Unite_B2
+HotspotPanoramaOverlayArea_ABFBFFFF_B69E_2722_41C8_B8457EF7E6CC.toolTip = Unite_B2
+HotspotPanoramaOverlayArea_8B475B6E_9D00_EFA3_41D6_9A7CC0977F5A.toolTip = Unite_B3
+HotspotPanoramaOverlayArea_ABF41000_B691_D8DE_41E5_34F3F8FDBC00.toolTip = Unite_B3
+HotspotPanoramaOverlayArea_D38FF9AF_F0A7_9998_41E3_B46A2C907D17.toolTip = Unite_C1
+HotspotPanoramaOverlayArea_D8E1B811_F0E1_8688_41D4_F110BFA4F999.toolTip = Unite_C2
+HotspotPanoramaOverlayArea_D592A795_F0E7_8988_4187_C94329F24FCA.toolTip = Unite_C3
+
+## Media
+
+### Floorplan
+
+### Image
+imlevel_36602355_2F93_C037_41C1_B32279462134.url = media/map_D0D5D2E7_C395_B621_41BA_F8D574721747_en_0.webp
+imlevel_36600355_2F93_C037_41C2_811B0FC5F3A0.url = media/map_D0D5D2E7_C395_B621_41BA_F8D574721747_en_1.webp
+imlevel_3660C326_2F93_C015_41A9_4FACF3AC8A43.url = media/map_D0EBDFC7_C395_AE61_41B3_D1BCD33B0E40_en_0.webp
+imlevel_3660A326_2F93_C015_4189_4E08DBBA48FE.url = media/map_D0EBDFC7_C395_AE61_41B3_D1BCD33B0E40_en_1.webp
+imlevel_36608326_2F93_C015_41C6_7E8B073AEFE1.url = media/map_D0EBDFC7_C395_AE61_41B3_D1BCD33B0E40_en_2.webp
+imlevel_365FA2FE_2F93_C1F2_41BC_BD1D3B3BB6C4.url = media/map_D73DFC7D_C396_5221_41E1_4B45CF96D3AA_en_0.webp
+imlevel_365F92FE_2F93_C1F2_41A1_2F6FFCBF965A.url = media/map_D73DFC7D_C396_5221_41E1_4B45CF96D3AA_en_1.webp
+imlevel_365F72FF_2F93_C1F2_41A2_B26FA2CC2EEC.url = media/map_D73DFC7D_C396_5221_41E1_4B45CF96D3AA_en_2.webp
+imlevel_365F52FF_2F93_C1F2_41BC_26C2C52F03D6.url = media/map_D73DFC7D_C396_5221_41E1_4B45CF96D3AA_en_3.webp
+imlevel_3BA9CDB7_2F73_C072_41C7_15E9340EC231.url = media/panorama_A330CAD4_93AF_F93E_41D8_24F7DE077746_HS_01f53zjh_en.webp
+imlevel_3BA58CF3_2F73_C1F3_41C4_6830CA43CA0A.url = media/panorama_A330CAD4_93AF_F93E_41D8_24F7DE077746_HS_6utkfvq7_en.webp
+imlevel_38725FAE_2F73_C012_41A1_6BCF2ACD1819.url = media/panorama_A330CAD4_93AF_F93E_41D8_24F7DE077746_HS_lrvxfw1u_en.webp
+imlevel_3BA4DCCA_2F73_C012_41C7_263EABE622FE.url = media/panorama_A330CAD4_93AF_F93E_41D8_24F7DE077746_HS_mutf1ucg_en.webp
+imlevel_3BA7DD89_2F73_C01F_4189_AE7A4B9453F8.url = media/panorama_A330CAD4_93AF_F93E_41D8_24F7DE077746_HS_turyxcr3_en.webp
+imlevel_3AE3E58E_2F73_C015_41BA_C1C39321E071.url = media/panorama_AD7C813E_B692_5B22_41D4_1692686D38BC_HS_7rxfsmi1_en.webp
+imlevel_3AE194D6_2F73_C035_41B8_104336F80E6E.url = media/panorama_AD7C813E_B692_5B22_41D4_1692686D38BC_HS_k9rxbsue_en.webp
+imlevel_3AE1C4FA_2F73_C1F2_41C5_1AC53F44113A.url = media/panorama_AD7C813E_B692_5B22_41D4_1692686D38BC_HS_tulnhhmv_en.webp
+
+### Subtitle
+album_9F98C41F_9269_89EC_41DD_B28702EB725F.subtitle = Alboum for house 1
+panorama_A330CAD4_93AF_F93E_41D8_24F7DE077746.subtitle = UNIT_1 \
+ \
+
+
+### Title
+album_9F98C41F_9269_89EC_41DD_B28702EB725F.label = Albume1
+panorama_D7248CC1_DA06_AA6D_41D6_4BA5928C238D.label = Drone-Day
+panorama_AD7C813E_B692_5B22_41D4_1692686D38BC.label = Filter
+model_736BBD4E_7F65_5889_41D9_ADF528F9EDEB.label = INTERACTIVE TOUR
+panorama_A330CAD4_93AF_F93E_41D8_24F7DE077746.label = Master plan
+album_815C2B69_9F03_6FA1_41E1_0F5BE60CC812.label = Photo Album 3
+album_85442870_9759_304A_41D6_B80BBC112A50.label = Photo Album Unit_21
+album_EA4F6C56_CAE2_F850_41C8_DAC63C04A6B0.label = Photo Project
+album_EA568C65_CAE2_F87F_41AC_0B7B1EBA82A3_0.label = Unit_21
+album_85442870_9759_304A_41D6_B80BBC112A50_0.label = Unit_21
+album_EA565C6B_CAE2_F870_41DE_36C9DFCD4E68_1.label = Unit_22
+album_85442870_9759_304A_41D6_B80BBC112A50_1.label = Unit_22
+album_EA565C6C_CAE2_F870_41BF_1737E8FB7F85_2.label = Unit_23
+album_85442870_9759_304A_41D6_B80BBC112A50_2.label = Unit_23
+video_FEEBF958_F116_8E0F_41DD_F5E4053F56B9.label = Video
+map_D73DFC7D_C396_5221_41E1_4B45CF96D3AA.label = floor plan 1
+map_D0EBDFC7_C395_AE61_41B3_D1BCD33B0E40.label = floor plan 2
+map_D0D5D2E7_C395_B621_41BA_F8D574721747.label = flor plan 3
+album_9F98C41F_9269_89EC_41DD_B28702EB725F_0.label = image _1_for_home
+album_9F98C41F_9269_89EC_41DD_B28702EB725F_1.label = image _2_for_home
+album_9F98C41F_9269_89EC_41DD_B28702EB725F_2.label = image _3_for_home
+album_9F98C41F_9269_89EC_41DD_B28702EB725F_3.label = image _4_for_home
+photo_8B1D43A3_92A8_8F6F_41D8_DEBD3839691D.label = image _5_for_home
+photo_8B1D43A3_92A8_8F6F_41D8_DEBD3839691D.label = image _5_for_home
+album_9F98C41F_9269_89EC_41DD_B28702EB725F_4.label = image _6_for_home
+album_9F98C41F_9269_89EC_41DD_B28702EB725F_5.label = image _7_for_home
+album_815C2B69_9F03_6FA1_41E1_0F5BE60CC812_0.label = pexels-dropshado-2251247
+album_815C2B69_9F03_6FA1_41E1_0F5BE60CC812_1.label = pexels-expect-best-79873-323780
+album_815C2B69_9F03_6FA1_41E1_0F5BE60CC812_2.label = pexels-falling4utah-2724749
+video_83160B55_943C_6F0C_41CB_6D1BC0852CF7.label = vedio
+panorama_DE1606EB_F0DF_8B98_41CA_EC5BDB957DB2.label = الغرفة الماستر
+panorama_C111A7C4_F0E0_8988_41E3_A2616FF3E748.label = المدخل
+panorama_DE166F2D_F0DF_FA9B_41E1_75543C167B07.label = المطبخ
+panorama_DE15C89C_F0DF_87B8_41D6_AF10D76FDA88.label = حمام
+panorama_C3C81728_F0A1_8A87_41E5_E056D8BAE830.label = حمام خارجي
+panorama_DE6AC4DD_F0A0_8FB8_41AB_4ECF720DD7CA.label = حمام داخلي
+panorama_DE153596_F0DF_8988_41E9_0FB858D19078.label = صالة
+panorama_DE15E342_F0DF_8A8B_41CF_635FD738EB99.label = صالة
+panorama_DE157CCF_F0DF_9F99_4190_4F19F7078A48.label = غرفة
+panorama_DE15EAC5_F0DF_BB89_41EA_BB0D839C36FD.label = غرفة
+panorama_DE6A31F3_F0A0_8989_41E2_C1DEAEC68A92.label = غرفة الغسيل
+panorama_DE154296_F0DF_8B88_41D5_6C00B099DBD8.label = ممر الغرف
+
+### Video
+videolevel_36591F7C_2F93_C0F6_41B3_8621FE166D20.url = media/video_83160B55_943C_6F0C_41CB_6D1BC0852CF7_en.mp4
+videolevel_36591F7C_2F93_C0F6_41B3_8621FE166D20.posterURL = media/video_83160B55_943C_6F0C_41CB_6D1BC0852CF7_poster_en.jpg
+videolevel_3659AEE6_2F93_C015_41C6_3BD8E798B615.url = media/video_FEEBF958_F116_8E0F_41DD_F5E4053F56B9_en.mp4
+videolevel_3659AEE6_2F93_C015_41C6_3BD8E798B615.posterURL = media/video_FEEBF958_F116_8E0F_41DD_F5E4053F56B9_poster_en.jpg
+
+### Video Subtitles
+
+## Popup
+
+### Title
+window_EA951A97_F060_9B88_41D7_4888D06DDBFD.title = Image For Unit_1
+window_ECF4EAEC_F07F_7B9F_4156_CA0E60085A90.title = Image For Unit_1
+window_AEF5774B_9398_9716_41D7_600166976742.title = Image For Unit_1
+window_D561C5B6_9269_8B7E_41CE_805A1720A796.title = What this title for alboum
+
+## Skin
+
+### Button
+Button_A826BEFA_939F_96F1_41DE_EAFEE7AA6CF0_mobile.label = Booking 
+Button_115FB6C4_06E7_228E_414C_845305513D3C.label = Building 1
+Button_1D7A78D3_06DF_2E8B_4193_2F902F8DE7AB.label = Building 2
+Button_13894613_06EB_258A_4166_3F1ACC92CDFA.label = Building 3
+Button_D033B92C_C392_D227_41DD_249C022D46B4.label = F1
+Button_D01AF11C_C392_53E0_41BD_CBB8424601C7.label = F2
+Button_AF17E439_939F_8972_41DF_421B9B2A5B2F_mobile.label = Floor Plan
+Button_8D9286C0_C492_5E5F_41D9_02970BBAD35C.label = GF
+Button_ECF41AF0_F07F_7B87_41E5_3248E1528AFF.label = Interior
+Button_A4BAABF8_93A7_7EF2_41D4_F92886668508.label = Interior
+Button_EA944A99_F060_9BB8_41DB_59D9B204F57C.label = Interior
+Button_A4BAABF8_93A7_7EF2_41D4_F92886668508_mobile.label = Interior
+Button_A88148A7_9398_991E_41D3_3F26E5806D3C.label = Media
+Button_EA985A95_F060_9B88_41DD_B4C23E270F6C.label = Media
+Button_A88148A7_9398_991E_41D3_3F26E5806D3C_mobile.label = Media
+Button_ECF85AEA_F07F_7B9B_41D2_2701D23869B5.label = Media
+Button_10781771_06E6_E387_4172_122AB550D908.label = View 360
+Button_A9D3A9A7_B93B_3DF6_41D1_043874D3E0DD.label = Virtual Twins
+
+### Image
+Image_D0752BAD_C372_B621_41D1_A4115388E9BC.url = skin/Image_D0752BAD_C372_B621_41D1_A4115388E9BC_en.jpg
+Image_DD79ED4F_E624_E100_41E4_2262FDDA3302.url = skin/Image_DD79ED4F_E624_E100_41E4_2262FDDA3302_en.jpg
+Image_DFB87382_E624_E103_41BE_AB1611482C48.url = skin/Image_DFB87382_E624_E103_41BE_AB1611482C48_en.jpg
+Image_EA9A1A93_F060_9B88_41ED_6F234E5BE854.url = skin/Image_EA9A1A93_F060_9B88_41ED_6F234E5BE854_en.jpg
+Image_ECF94AE5_F07F_7B89_41EC_77ADCCB4C3C2.url = skin/Image_ECF94AE5_F07F_7B89_41EC_77ADCCB4C3C2_en.jpg
+
+### Label
+Label_B5E0A854_AC5B_D5B2_41DA_45721BA01B4B.text =  A
+Label_978794A6_B7F7_D922_4193_482CAAE1A411.text = 100 M
+Label_9765278A_B7F2_27E2_41C3_0E68EA406EFC.text = 2 Bathroom
+Label_97E38EFD_B7F7_E926_41C5_81A3542FA1F2.text = 200 M
+Label_B63A3FA5_AC5B_4A92_41BD_AF6A0BAB5375.text = 225K$
+Label_B733E392_AC59_3AB6_41D4_49BE48EF6ADE.text = 3 Bathroom
+Label_A8AF1D49_B7FE_2B6E_41E4_334EEE04E4FE.text = 3 Bedroom
+Label_979D182C_B7F2_2926_41D1_FF52F59D9FDA.text = 300K$
+Label_A8D864F8_B7FE_D92E_41E5_4BB0405F8CBB.text = 4 Bedroom
+Label_B78EA9E9_AC6A_D693_41DA_AB0F9B9A8355.text = B
+Label_975A5B70_B7EF_EF3E_41E5_4FC1DF71C061.text = BATHROOM NUMBER
+Label_A852AF28_B7F3_E72E_41DB_F0CDAD1DAD31.text = BEDROOM NUMBER
+Label_B58245BC_AC67_5EF2_41B0_6553A3EDA45A.text = C
+Label_E890BF64_C4B2_AE27_41DC_62C5F272939A.text = Floors
+Label_9719C592_B7F2_FBE2_41DA_225382AB5CFC.text = PRICE
+Label_AF0AF8A0_B925_FBEA_41E1_A512602082A2.text = SURFACE
+Label_97813AA5_B7F1_E926_41AE_1CF602F3EC9A.text = Type
+Label_DE178720_E65C_2100_41EA_6DABF3D94D4B.text = مشاريع الشركة
+
+### Multiline Text
+HTMLText_8645ECA5_9F01_EAA1_41CC_19906A8C3267.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:19px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:19px;"><B>MODEL A</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:19px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:19px;"><B>----------------------------------------</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:14px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>SURFACE</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>50M</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>PRICE</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>225k$</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>BEDROOM COUNT</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>3</I></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>LIVING ROOM</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>2</I></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>PATHROOM COUNT</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>2</I></SPAN></SPAN></DIV></div>
+HTMLText_BEC4AF22_9F01_A7A3_41D2_461B90CCCB31.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:19px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:19px;"><B>MODEL B</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:19px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:19px;"><B>----------------------------------------</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:14px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>SURFACE</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>300M</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>PRICE</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>200k$</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>BEDROOM COUNT</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>2</I></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>LIVING ROOM</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>1</I></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>PATHROOM COUNT</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>1</I></SPAN></SPAN></DIV></div>
+HTMLText_F374E929_B9F2_2B2E_41C0_B94F9F53F9DB.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:19px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:19px;"><B>MODEL C</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:19px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:19px;"><B>----------------------------------------</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:14px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>SURFACE</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>240M</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>PRICE</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>400k$</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>BEDROOM COUNT</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>5</I></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>LIVING ROOM</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>2</I></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><B><I>PATHROOM COUNT</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:Tahoma, Geneva, sans-serif;"><I>2</I></SPAN></SPAN></DIV></div>
+HTMLText_86A3FAC9_92A9_FE89_419F_729466EE0061.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:21px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>UNIT Number</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:21px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:21px;"><B>-------------------------</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>SURFACE :100 sqm</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>PRICE :250K </B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>BEDROOM COUNT: 2</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>BATHROOM COUNT:3</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>LIVINGROOM COUNT: 2</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>Model : A</B></SPAN></SPAN></DIV></div>
+HTMLText_EB684AAB_F060_9B98_41E1_A77CE59FA4C0.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:21px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>UNIT Number</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:21px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:21px;"><B>-------------------------</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>SURFACE :100 sqm</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>PRICE :250K </B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>BEDROOM COUNT: 2</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>BATHROOM COUNT:3</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>LIVINGROOM COUNT: 2</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>Model : B</B></SPAN></SPAN></DIV></div>
+HTMLText_ECCF0AFB_F07F_7B79_41E8_54C4E47AF20B.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:21px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>UNIT Number</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:21px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:21px;"><B>-------------------------</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>SURFACE :100 sqm</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>PRICE :250K </B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>BEDROOM COUNT: 2</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>BATHROOM COUNT:3</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>LIVINGROOM COUNT: 2</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;"><B>Model : C</B></SPAN></SPAN></DIV></div>
+HTMLText_86A3FAC9_92A9_FE89_419F_729466EE0061_mobile.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:10.5px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:10.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:10.5px;"><B>UNIT_1</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:10.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:10.5px;"><B>---------------------------------</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:8.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:8.5px;"><B>SURFACE</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:8.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:8.5px;">50 m</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:8.5px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:8.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:8.5px;"><B>PRICE </B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:8.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:8.5px;">225k$</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:8.5px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:8.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:8.5px;"><B>BEDROOM COUNT</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:8.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:8.5px;">2</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:8.5px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:8.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:8.5px;"><B>BATHROOM COUNT</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:8.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:8.5px;">3</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:8.5px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:8.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:8.5px;"><B>LIVINGROOM COUNT</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:8.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:8.5px;">2</SPAN></SPAN></DIV></div>
+HTMLText_873A08C9_92E8_9AC1_41E0_96508F269AF3_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:10.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:10.5px;"><B>Available</B></SPAN></SPAN></DIV></div>
+HTMLText_D30D9DAA_CA9E_D8F0_41E8_A5353E19590B.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:49.54px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:8.01px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:right;font-size:42px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:42px;font-family:'Calibri';">مشروع الصدفة</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:8.01px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:right;font-size:16.99999999999996px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:'Calibri';"><B>يُعد المشروع فرصة مثالية للعائلات التي تبحث عن سكن فاخر وعصري في موقع متميز وذو جودة عالية.</B></SPAN></SPAN></DIV><DIV STYLE="text-align:right;font-size:16.99999999999996px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:'Calibri';"><B>تتميز الفلل في هذا المشروع بتصميم حديث وفاخر، بمساحات رحبة تلبي جميع الاحتياجات والمتطلبات  للحياة للحياة الحديثة </B></SPAN></SPAN></DIV><DIV STYLE="text-align:right;font-size:16.99999999999996px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:'Calibri';"><B>كما تمتاز المنطقة المحيطة بقربها من كورنيش الخبر، ومراكز التسوق، والمستشفيات، والمطاعم، والمقاهي، والجامعات، وغيرها من الخدمات التي قد يحتاجها السكان</B></SPAN><SPAN STYLE="font-size:17px;font-family:'Calibri';"><B>.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:8.01px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:right;font-size:25.99999999999996px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:26px;font-family:'Calibri';"><B>مميزات المشروع</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:26px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:8.01px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:center;font-size:16.99999999999996px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:'Calibri';"><B>يُعد المشروع فرصة مثالية للعائلات التي تبحث عن سكن فاخر وعصري في موقع متميز وذو جودة عالية.</B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:16.99999999999996px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:'Calibri';"><B>تتميز الفلل في هذا المشروع بتصميم حديث وفاخر، بمساحات رحبة تلبي جميع الاحتياجات والمتطلبات الحديثة للحياة العصرية</B></SPAN><SPAN STYLE="font-size:17px;"><B>.</B></SPAN></SPAN></DIV></div>
+
+### Tooltip
+IconButton_FF352742_E40E_1842_41E9_D6B90F1CDD79.toolTip = Company Project
+IconButton_9759512D_845B_6FBE_41B7_8A9CB047A99A_mobile.toolTip = Drone View
+IconButton_91103F2B_84CC_93BA_41AB_E222BCCACACA_mobile.toolTip = Garden View
+IconButton_97254EE6_844D_B2AD_41D2_E9663E1E94E4_mobile.toolTip = Human View
+IconButton_97DA21B2_845D_AEA5_41A8_77488999E516_mobile.toolTip = Main View
+IconButton_FF34AF38_E406_09CE_41E5_3118DAA2A4B3.toolTip = Project Info
+IconButton_8EE380DA_954A_DFC6_41D4_2A376340279C.toolTip = Return
+Image_EA9A1A93_F060_9B88_41ED_6F234E5BE854.toolTip = Show Floor details
+Image_ECF94AE5_F07F_7B89_41EC_77ADCCB4C3C2.toolTip = Show Floor details
+Image_D0752BAD_C372_B621_41D1_A4115388E9BC.toolTip = Show Floor details
+IconButton_FFF434DE_E40A_1842_41D8_ABD9F57CA425.toolTip = Surround
+IconButton_FF152191_E40E_18C1_41DE_1999D29F2FD3.toolTip = Types
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Main Tour
+
+## VR Menu
+
+### Text
+MenuItem_FABFE977_E664_6101_41E2_C04F4860CA7C.label = 1
+MenuItem_A67ADB6C_E7EC_6100_41CE_B67FF20D948C.label = 13
+MenuItem_A67AEB6C_E7EC_6100_41D6_DFD234BEA037.label = 19
+MenuItem_FABF9976_E664_6103_41D3_285A63F6037D.label = BATHROOM
+MenuItem_FABE3977_E664_6101_41E0_218D5BAA7181.label = BATHROOM
+MenuItem_FABF4976_E664_6103_41DF_AA1B4479DBC9.label = BEDROOM
+MenuItem_FABF8976_E664_6103_41E7_E4D04A2AF404.label = BEDROOM
+MenuItem_FABFA976_E664_6103_41C9_8F085F3AC052.label = Drone-Night
+MenuItem_FABF5976_E664_6103_41D2_3A3F30C763EC.label = HALL
+MenuItem_FABF7976_E664_6103_41E5_F3CBDB193917.label = Human-Day
+MenuItem_FABFC977_E664_6101_41EA_01B983E979F4.label = Human-Night
+MenuItem_A1B138B4_E7EF_EF07_41DD_99346DE30C64.label = INTERACTIVE TOUR
+MenuItem_FABF6976_E664_6103_41D7_CB7BC0B762EE.label = LIVINGROOM
+MenuItem_D9DCA260_F115_823E_41ED_8A2BD6BB13D6.label = Master plan
+Menu_FAAF28FC_E664_6F07_41E5_848DD33C39FD.label = Media
+MenuItem_FC2C461D_F113_8206_41E6_8E74C7A1ADC4.label = الغرفة الماستر
+MenuItem_FC2C661C_F113_8206_41D4_55487C0DA145.label = المدخل
+MenuItem_FC2C061C_F113_8206_41E9_0C9F5027BE7D.label = المطبخ
+MenuItem_FC2C161C_F113_8206_41ED_1D8CDCDBEA36.label = حمام
+MenuItem_FC2C561C_F113_8206_41DD_353A1D8F0D93.label = حمام خارجي
+MenuItem_FC2D961D_F113_8206_41EB_090A293EAE8B.label = حمام داخلي
+MenuItem_FC2C761C_F113_8206_41E9_1C9F2D998460.label = صالة
+MenuItem_FC2DA61D_F113_8206_41EA_B5E726B0FAE7.label = صالة
+MenuItem_FC2DB61D_F113_8206_41EC_B7BB77EA9500.label = غرفة
+MenuItem_FC2D861D_F113_8206_41E3_6F62F34EEDB0.label = غرفة
+MenuItem_FC2C261C_F113_8206_41ED_0F8401789DD9.label = غرفة الغسيل
+MenuItem_FC2B961D_F113_8206_41CD_A07009A01E99.label = ممر الغرف
